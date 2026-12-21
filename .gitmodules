@@ -1,0 +1,7 @@
+[submodule "profitmaker-react"]
+	path = profitmaker-react
+	url = https://github.com/suenot/profitmaker.git
+[submodule "profitmaker-agent"]
+	path = profitmaker-agent
+	url = https://github.com/suenot/profitmaker-agent.git
+	branch = main

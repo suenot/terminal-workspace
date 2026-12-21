@@ -1,0 +1,13 @@
+# This folder also holds other checkouts and local notes.
+# Only what is listed here belongs to this repository.
+/*
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/CHANGELOG.md
+!/VERSION
+!/deploy/
+!/profitmaker-react
+!/profitmaker-agent
+.DS_Store
+.env*
