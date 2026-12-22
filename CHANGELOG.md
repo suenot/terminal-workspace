@@ -4,6 +4,16 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-22
+
+### Added
+- **The terminal stays signed in while it is open.** It renews the sign-in before the token runs out, and the live connection takes the new token without a break. When the sign-in does end, for example after signing out elsewhere, the top bar offers "Sign in again" and one notice says what stopped.
+- `notes/sign-in-ended-copy.md`: why the notice is worded as it is.
+- Pins profitmaker v3.68.0 and profitmaker-agent v0.2.0.
+
+### Fixed
+- The banners about a missing access token and a lost connection no longer cover the top bar with its sign-in button.
+
 ## [0.7.0] - 2026-12-22
 
 ### Changed
