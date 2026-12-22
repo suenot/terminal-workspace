@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.16.1] - 2026-12-22
+
+### Fixed
+- A request to the terminal API without a valid sign-in answers with an error code (`UNAUTHORIZED` or `FORBIDDEN`), as the API docs say, not with a plain string.
+
+### Changed
+- Pins profitmaker v4.3.1.
+
 ## [0.16.0] - 2026-12-22
 
 ### Added
