@@ -28,3 +28,26 @@ Dropped: AES, master key, key source, session, and the settings of the server. T
 | The MarketMaker option | Cloud vault, Synced across devices, Works in every terminal you sign in to with MarketMaker | **Works in every terminal you sign in to with MarketMaker.** The one reason to pick it |
 | The place in an account's row | db, env, SERVER, server database, server settings | **server database**, **server settings**, **keychain**, **MarketMaker account**. The same words as in the guide |
 | The top bar when the sign-in is over | Session expired, Log in, Sign in again | **Sign in again**. The same button name as for the MarketMaker sign-in |
+
+## KeyBook (3.72.0, 2026-12-22)
+
+The reader is the owner of the computer. They keep exchange keys in KeyBook and see its window ask for a fingerprint while they trade.
+
+Meanings that stay:
+
+1. Accounts are added in KeyBook, not here, and appear by themselves.
+2. A question from KeyBook is expected: the terminal asked for a key.
+3. When accounts are missing, KeyBook is locked or not running. The way back is to unlock it and try again.
+4. The server cannot keep a stop for these accounts, because nobody may be there to confirm the keys. What to do instead comes in the same sentence.
+
+Dropped: MCP, child process, how long keys stay in memory, the word "attended". The first two are about how it is built; the timings are in the guide.
+
+| Place | Considered | Chosen, and why |
+|---|---|---|
+| Under the list of accounts | Managed by KeyBook, Accounts are synced from your vault, KeyBook protects these keys, Add accounts in KeyBook and they appear here | **Add accounts in KeyBook and they appear here. KeyBook asks you before it gives their keys.** Where to go, then why a window will open |
+| The vault is locked | Vault unavailable, Authentication required, KeyBook accounts are hidden, KeyBook is locked. Unlock it to use its accounts | **KeyBook is locked. Unlock it to use its accounts.** The cause and the fix |
+| KeyBook does not run | Connection failed, KeyBook error, KeyBook did not answer: check that it is installed and opens | **KeyBook did not answer: check that it is installed and opens.** Two things the reader can check |
+| The button next to both | Retry, Reload, Refresh accounts, Try again | **Try again.** The same words as elsewhere in the terminal |
+| Take profit or stop loss the exchange does not attach | Not supported for this account, KeyBook accounts cannot use protection, This account's keys need your confirmation, so the server cannot place a take profit or stop loss while you are away | **The last one**, then "Use another account, or send the order without them." The reason is true for the reader: they are the one who confirms |
+| Trailing stop | Unavailable, Trailing needs a server account, Only the server can follow the price for a trailing stop, and this account's keys need your confirmation | **The last one**, then "Choose a fixed stop loss." It names the choice next to it |
+| Stop order | Not available, The exchange has no stop here, This account's keys need your confirmation, so the server cannot place a stop while you are away, and this exchange does not keep one here | **The last one**, then "Use another account for the stop." |

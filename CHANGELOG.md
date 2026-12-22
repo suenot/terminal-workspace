@@ -4,6 +4,13 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-22
+
+### Added
+- **Keep exchange keys in KeyBook.** On your own computer the terminal takes the keys from your KeyBook vault after you confirm with a fingerprint or a password, and stores no key itself.
+- `notes/key-sources-copy.md` also explains the texts about KeyBook.
+- Pins profitmaker v3.72.0 and profitmaker-agent v0.2.0.
+
 ## [0.11.0] - 2026-12-22
 
 ### Added
