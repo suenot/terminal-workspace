@@ -4,6 +4,18 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-22
+
+### Added
+- **An order that got no answer is looked for on the exchange.** The terminal shows it as placed when the server finds it there, so "Order not confirmed" is left for the orders that could not be found.
+
+### Fixed
+- Orders from the order form reach Gate, and orders on Crypto.com and Coinbase carry their client order id.
+- Closed orders show up on Bybit, OKX, Bitget, KuCoin, Gate, Kraken and other exchanges where the list was empty.
+
+### Changed
+- Pins profitmaker v4.3.0 and profitmaker-agent v0.2.0.
+
 ## [0.15.0] - 2026-12-22
 
 ### Security
