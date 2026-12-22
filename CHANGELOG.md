@@ -4,6 +4,17 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-22
+
+### Added
+- **Trade times in microseconds or milliseconds, as you choose.** The switch is in the time menu of the status bar, under the time zones.
+- `notes/time-unit-copy.md`: why the switch is worded as it is.
+- Pins profitmaker v3.69.0 and profitmaker-agent v0.2.0.
+
+### Fixed
+- A widget an agent adds without a title shows its name, not its technical type.
+- The server says once, not every minute, that the price list was rejected.
+
 ## [0.8.0] - 2026-12-22
 
 ### Added
