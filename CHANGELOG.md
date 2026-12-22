@@ -4,6 +4,12 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-22
+
+### Added
+- **News.** A News widget with headlines about the group's coin, the crypto and business press, regulators and central banks, and marks on the chart at the bars where headlines came out. The agent reads the same headlines with a command. The headlines come from news-warehouse-crypto, which only the terminal's server talks to; a terminal without it configured shows no news.
+- Pins profitmaker v3.63.0 and profitmaker-agent v0.2.0.
+
 ## [0.2.0] - 2026-12-22
 
 ### Added
