@@ -4,6 +4,17 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-22
+
+### Security
+- **Exchange keys that an old version left in a browser are found and moved or deleted.** The first versions of the terminal kept them there unprotected. The terminal now names the accounts and offers to import them into the server's key storage or to delete them.
+
+### Changed
+- Pins profitmaker v4.2.0 and profitmaker-agent v0.2.0.
+
+### Added
+- `notes/old-keys-copy.md` explains the texts of the notice.
+
 ## [0.14.0] - 2026-12-22
 
 ### Changed
