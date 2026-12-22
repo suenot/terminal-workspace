@@ -4,6 +4,9 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+### Changed
+- profitmaker's docs now say why the server does not run on Cloudflare Workers, with measurements (`docs/cloudflare.md`, after v3.72.0, no code change).
+
 ## [0.12.0] - 2026-12-22
 
 ### Added
