@@ -4,6 +4,16 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-22
+
+### Added
+- **Trading signals.** A Signals widget shows where the control panel's daily rules on US stocks and indexes stand after the last US close, with the history of each, and the chart marks the days they changed. The agent reads the same list and can only propose an order from it. The terminal's server asks the control panel with the trader's own sign-in, so everyone sees what their account may see. A terminal without it configured shows no signals.
+- `notes/signals-copy.md`: why the widget is worded as it is.
+- Pins profitmaker v3.66.0 and profitmaker-agent v0.2.0.
+
+### Fixed
+- The instrument picker finds every pair of a market, not only the first 500.
+
 ## [0.5.0] - 2026-12-22
 
 ### Added
