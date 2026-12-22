@@ -4,6 +4,15 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-22
+
+### Added
+- **Ready for a separate exchange key service.** The terminal's server asks for exchange keys with the user's own session token, so the service that keeps the keys can check it. Two settings switch the source; until then keys come from the auth service as before. Place Order says until when an order kept by the server can fire.
+- Pins profitmaker v3.64.1 and profitmaker-agent v0.2.0.
+
+### Fixed
+- An instrument can be picked in a widget without a group color, and in a maximized one. An order the agent proposes shows over a maximized widget.
+
 ## [0.3.0] - 2026-12-22
 
 ### Added
