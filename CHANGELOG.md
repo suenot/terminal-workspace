@@ -4,8 +4,18 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-22
+
 ### Changed
-- profitmaker's docs now say why the server does not run on Cloudflare Workers, with measurements (`docs/cloudflare.md`, after v3.72.0, no code change).
+- **One web client, one API, one port.** The terminal is the SolidJS page alone, and the server speaks API v2 alone, on one port. What used API v1 or Socket.IO on port 3002 moves to API v2; the agent already used it and needs no change.
+- profitmaker's docs now say why the server does not run on Cloudflare Workers, with measurements (`docs/cloudflare.md`).
+- Pins profitmaker v4.0.1 and profitmaker-agent v0.2.0.
+
+### Fixed
+- An installed module that does not fit the server, or crashes in it, no longer takes the server down: it is stopped and its page in the Module Store says why.
+
+### Removed
+- The React client, API v1, the Socket.IO port and module SDK 1. A module written for them needs a version for terminal API 2.
 
 ## [0.12.0] - 2026-12-22
 
