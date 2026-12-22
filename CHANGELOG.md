@@ -4,6 +4,18 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.14.0] - 2026-12-22
+
+### Changed
+- **An order without a clear answer is called "not confirmed".** The terminal no longer advises to try again: it tells you to check the open orders and positions first, because the exchange may have taken the order. Contract 1.23.0 carries the same mark for scripts and agents, and such an error is no longer marked as safe to repeat.
+- Pins profitmaker v4.1.1 and profitmaker-agent v0.2.0.
+
+### Fixed
+- **A guest is asked to sign in** by the chart and the other market widgets on a server that requires it. The chart used to say "Loading" forever.
+
+### Added
+- `notes/order-and-guest-copy.md` explains both sets of texts.
+
 ## [0.13.0] - 2026-12-22
 
 ### Changed
