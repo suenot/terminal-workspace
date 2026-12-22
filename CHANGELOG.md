@@ -4,6 +4,19 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-22
+
+### Added
+- **Footprint keeps its bars through a reload.** The server adds up the trades and keeps up to 60 bars of every length while the symbol is watched and for 5 minutes after. Scripts and agents read the same bars over HTTP, the stream, MCP and the CLI.
+- `notes/footprint-copy.md`: why the new texts of the widget are worded as they are.
+- Pins profitmaker v3.70.0 and profitmaker-agent v0.2.0.
+
+### Changed
+- Footprint outlines an imbalance only where the cell also holds a real share of the bar's volume, 3 % unless set otherwise.
+
+### Fixed
+- Footprint shows imbalances on coins with a coarse price step, such as SOL and LINK, and the seconds of bars shorter than a minute.
+
 ## [0.9.0] - 2026-12-22
 
 ### Added
