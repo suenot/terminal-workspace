@@ -4,6 +4,16 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-22
+
+### Added
+- **Trade on your own server without a MarketMaker account.** A self-hosted server signs people in with an email and a password and keeps their exchange keys in its own database, encrypted, or takes them from its settings.
+- `notes/key-sources-copy.md`: why the texts of the sign-in and of the key places are worded as they are.
+- Pins profitmaker v3.71.0 and profitmaker-agent v0.2.0.
+
+### Fixed
+- The Docker image of the terminal serves the page again; since 3.50.0 it answered 404.
+
 ## [0.10.0] - 2026-12-22
 
 ### Added
