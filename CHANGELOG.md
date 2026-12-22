@@ -4,6 +4,13 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-22
+
+### Changed
+- **The AssetFeed key is out of the browser.** The terminal's server keeps each trader's key encrypted and asks AssetFeed itself; the page only learns whether a key is set. A key saved in the browser earlier moves to the server by itself. The agent can now read the mentions of a coin, and can never set or see the key.
+- `notes/assetfeed-key-copy.md`: why the key form is worded as it is.
+- Pins profitmaker v3.67.0 and profitmaker-agent v0.2.0.
+
 ## [0.6.0] - 2026-12-22
 
 ### Added
