@@ -4,6 +4,12 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-22
+
+### Added
+- **Live market data from MarketMaker Stream.** The terminal's server can read trades, order books and candles of Bybit and Gate spot from Stream next to CCXT, and Data Provider Settings lets the trader choose the source. When the better source stops, the other one takes over within seconds and the terminal returns to it by itself. A server without it configured works as before.
+- Pins profitmaker v3.65.0 and profitmaker-agent v0.2.0.
+
 ## [0.4.0] - 2026-12-22
 
 ### Added
