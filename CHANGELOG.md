@@ -4,6 +4,12 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-22
+
+### Added
+- **The agent column.** Ctrl+` opens the owner's Claude Code or Codex in a column next to the charts. The agent sees what is on screen, down to the dates the chart shows, and its order proposals are confirmed or rejected in the page.
+- Pins profitmaker v3.62.0 and profitmaker-agent v0.2.0.
+
 ## [0.1.0] - 2026-12-22
 
 ### Added

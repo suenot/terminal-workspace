@@ -30,6 +30,8 @@ It installs both parts into `~/.profitmaker` as launchd agents. Everything liste
 | Terminal | http://127.0.0.1:8770 | `com.suenot.profitmaker-server` |
 | Agent host | http://127.0.0.1:8772 | `com.suenot.profitmaker-agent` |
 
+Open the terminal and press Ctrl+` for the agent column.
+
 `--dry-run` shows the steps, `--no-launchd` installs without starting. Other ports, updates and removal: [terminal](https://github.com/suenot/profitmaker/blob/master/deploy/local/README.md), [agent host](https://github.com/suenot/profitmaker-agent/blob/main/deploy/local/README.md).
 
 ## How the parts talk
