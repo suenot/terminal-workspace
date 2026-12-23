@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.17.0] - 2026-12-23
+
+### Added
+- **A stop, a take profit or a trailing stop can fire while its owner is signed out**, for a term the owner picks per order (1, 7, 30 or 90 days). The terminal asks the key service for a permission for that one order and gives it back when the order ends. It takes effect where the keys come from the key service; the hosted terminal still takes them from the auth service, where orders already fire without a sign-in.
+
+### Changed
+- Pins profitmaker v4.4.0 (contract 1.24.0). Needs keychain 1.0.0-alpha.1 or later for the new permissions.
+
 ## [0.16.1] - 2026-12-22
 
 ### Fixed
