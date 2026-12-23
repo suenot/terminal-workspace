@@ -8,6 +8,9 @@
 !/VERSION
 !/deploy/
 !/notes/
+!/.claude/
+/.claude/*
+!/.claude/CLAUDE.md
 !/profitmaker-react
 !/profitmaker-agent
 .DS_Store
