@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.18.0] - 2026-12-23
+
+### Added
+- **A stop loss, a take profit or a trailing stop can change its distance with time after the entry**, for example 10% until 30s, 2% until 1m, 0.5% after that. The server keeps such an order and moves its level by the clock.
+
+### Changed
+- Pins profitmaker v4.5.0 (contract 1.25.0).
+
 ## [0.17.0] - 2026-12-23
 
 ### Added
