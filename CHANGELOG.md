@@ -4,6 +4,18 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.19.0] - 2026-12-23
+
+### Added
+- **Modules install without npm.** The terminal has its own list of modules with archives on GitHub Releases, and an operator can install one from a link.
+
+### Changed
+- Pins profitmaker v4.6.1 (contract 1.26.0) with listing module 0.4.0: Live Listings opens with the latest 50 listings, and the listing widgets follow the theme.
+- The site profitmaker.cc and its docs describe version 4 on SolidJS 2.
+
+### Removed
+- Two unused tables of the terminal database.
+
 ## [0.18.0] - 2026-12-23
 
 ### Added
