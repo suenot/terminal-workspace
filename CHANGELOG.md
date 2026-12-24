@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.20.0] - 2026-12-24
+
+### Added
+- **A trading signal says whether the rule behind it beat chance on market history.** The verdict stands in the Signals widget, on the card of a chart mark and in the answer to an agent. The control panel sends it since its web version 0.47.0.
+
+### Changed
+- Pins profitmaker v4.7.0 (contract 1.27.0).
+
 ## [0.19.0] - 2026-12-23
 
 ### Added
