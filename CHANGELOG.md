@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.20.1] - 2026-12-25
+
+### Changed
+- Pins profitmaker v4.7.1 (contract 1.27.0): the order book answers for any depth on KuCoin, HTX, Bitfinex, LBank and Binance futures; ccxt 4.5.99; the API has a test suite that runs against any server.
+
 ## [0.20.0] - 2026-12-24
 
 ### Added
