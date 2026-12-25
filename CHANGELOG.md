@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.22.0] - 2026-12-25
+
+### Added
+- Pins profitmaker v4.9.0 (contract 1.29.0): an order names its leverage on exchanges where each order carries its own (KuCoin, Bitfinex, coin-margined HTX), in both servers, the web client and for agents.
+
+### Fixed
+- Orders on coin-margined contracts of HTX, which the exchange refused before.
+
 ## [0.21.0] - 2026-12-25
 
 ### Added
