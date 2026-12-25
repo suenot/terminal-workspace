@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.21.0] - 2026-12-25
+
+### Added
+- Pins profitmaker v4.8.0 (contract 1.28.0): a page can hear of its own orders over the live stream instead of asking for the list. The server in Rust offers it; the server in use now answers "not supported", and the page asks as before.
+
 ## [0.20.6] - 2026-12-25
 
 ### Fixed
