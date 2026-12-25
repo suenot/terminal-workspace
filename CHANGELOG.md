@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.22.1] - 2026-12-25
+
+### Fixed
+- Pins profitmaker v4.9.1 (contract 1.29.0): orders on Bitvavo go through, the live ticker of an exchange that does not push it is at most 5 seconds old, and a live subscription tells when its exchange fails.
+
 ## [0.22.0] - 2026-12-25
 
 ### Added
