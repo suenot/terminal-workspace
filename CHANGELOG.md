@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.20.5] - 2026-12-25
+
+### Fixed
+- Pins profitmaker v4.7.5 (contract 1.27.0): of a take profit and a stop loss on one position only one can go to the exchange at a time; a conditional order cut off by a restart is looked up on the exchange and never sent twice; the server stops cleanly when its container is stopped.
+
 ## [0.20.4] - 2026-12-25
 
 ### Fixed
