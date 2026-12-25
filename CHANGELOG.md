@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.20.2] - 2026-12-25
+
+### Changed
+- Pins profitmaker v4.7.2 (contract 1.27.0): an answer to a command for an open page counts only when it comes from a page of the same person.
+
 ## [0.20.1] - 2026-12-25
 
 ### Changed
