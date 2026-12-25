@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.20.6] - 2026-12-25
+
+### Fixed
+- Pins profitmaker v4.7.6 (contract 1.27.0): the keys of an exchange account are used at its own exchange only.
+
 ## [0.20.5] - 2026-12-25
 
 ### Fixed

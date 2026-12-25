@@ -18,7 +18,7 @@ grep -o '"ccxt@[^"]*"' profitmaker-react/bun.lock
 **A newer version:** update without asking, in its own issue and PR, before the session's task. If the task is urgent, update right after it.
 
 1. In `profitmaker-react/packages/server` run `bun add ccxt@^<version>` with the Bun version from `packageManager` in the root `package.json`. Commit `package.json` and `bun.lock` together.
-2. Read the [ccxt changelog](https://github.com/ccxt/ccxt/blob/master/CHANGELOG.md) between the two versions: changed methods, renamed or removed exchanges. A removed exchange id gets an alias in `packages/server/src/services/ccxtCache.ts`, next to `gateio` and `huobi`, so saved accounts keep working.
+2. Read the [ccxt changelog](https://github.com/ccxt/ccxt/blob/master/CHANGELOG.md) between the two versions: changed methods, renamed or removed exchanges. A removed exchange id gets an alias in `packages/server/src/services/exchangeIds.ts`, next to `gateio` and `huobi`, so saved accounts keep working.
 3. Run the checks from `CONTRIBUTING.md`. Then start the server without demo mode and read a ticker and an order book from a real exchange. Public data only, no orders.
 4. Release a patch version and deploy it. `ccxtVersion` in `GET /health` of the deployed server must show the new version. Then move the submodule pointer here.
 
