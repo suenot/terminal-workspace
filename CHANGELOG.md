@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.20.3] - 2026-12-25
+
+### Fixed
+- Pins profitmaker v4.7.3 (contract 1.27.0): the limit on failed sign-ins with a password counts an attempt from its start.
+
 ## [0.20.2] - 2026-12-25
 
 ### Changed
