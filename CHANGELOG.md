@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.20.4] - 2026-12-25
+
+### Fixed
+- Pins profitmaker v4.7.4 (contract 1.27.0): a command for an exchange account with the id `.` or `..` answers "not found".
+
 ## [0.20.3] - 2026-12-25
 
 ### Fixed
