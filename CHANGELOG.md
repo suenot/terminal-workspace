@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.22.2] - 2026-12-26
+
+### Fixed
+- Pins profitmaker v4.9.2 (contract 1.29.0): live data works on the 31 exchanges without streams in ccxt, and a subscription to one of them or to an unknown exchange no longer stops the server.
+
 ## [0.22.1] - 2026-12-25
 
 ### Fixed
