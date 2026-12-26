@@ -4,6 +4,16 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.24.0] - 2026-12-26
+
+### Changed
+- Pins profitmaker v4.11.1 (contract 1.30.0): "Kept by Exchange" is offered only where the exchange keeps the order you asked for, decided per market for nine exchanges.
+
+### Fixed
+- A stop entry kept by the exchange opens a position instead of being sent as an order that only closes one, a take profit or a stop loss the exchange would ignore is refused before it is sent, and trigger orders that wait on the exchange are in the Orders tab.
+- The Orders tab works on Binance.
+- The DOM Ladder shows a losing position in red.
+
 ## [0.23.1] - 2026-12-26
 
 ### Fixed
