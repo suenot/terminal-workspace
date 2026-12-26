@@ -4,6 +4,15 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.23.0] - 2026-12-26
+
+### Added
+- Pins profitmaker v4.10.0 (contract 1.30.0): AssetFeed Mentions has a window of 14 days and says why a request was refused.
+
+### Fixed
+- Fast clicks in the DOM Ladder and the Scalper are no longer lost while an earlier order is on its way.
+- AssetFeed Mentions starts with 7 days, so it works with a key of a small plan.
+
 ## [0.22.2] - 2026-12-26
 
 ### Fixed
