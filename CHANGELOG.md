@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.23.1] - 2026-12-26
+
+### Fixed
+- Pins profitmaker v4.10.1 (contract 1.30.0): after a lost connection the trade tape asks for the prints it missed and marks the time it could not fill, and the live stream comes back within seconds of the server instead of up to a minute.
+
 ## [0.23.0] - 2026-12-26
 
 ### Added
