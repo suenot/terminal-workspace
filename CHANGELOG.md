@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.25.1] - 2026-12-27
+
+### Fixed
+- Pins profitmaker v4.11.4 (contract 1.30.0): market orders work on Hyperliquid, and the Trades list stays where the reader scrolled it.
+
 ## [0.25.0] - 2026-12-27
 
 ### Added
