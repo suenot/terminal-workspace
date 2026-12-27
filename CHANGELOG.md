@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.25.0] - 2026-12-27
+
+### Added
+- Pins the docs of profitmaker after v4.11.3: the docs on www.profitmaker.cc (site 1.2.0, its own repository) show live schemes of the terminal and of TraderSDK, taken from the public API of arch.marketmaker.cc. The running terminal does not change.
+
 ## [0.24.2] - 2026-12-27
 
 ### Fixed
