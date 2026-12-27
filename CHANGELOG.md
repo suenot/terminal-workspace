@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.24.1] - 2026-12-27
+
+### Fixed
+- Pins profitmaker v4.11.2 (contract 1.30.0): turning a module off ends the live data it served or moves it to another provider. Live Listings (listing module 0.4.1) keeps its rows in time order and shows the date of a row from another day.
+
 ## [0.24.0] - 2026-12-26
 
 ### Changed
