@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.24.2] - 2026-12-27
+
+### Fixed
+- Pins profitmaker v4.11.3 (contract 1.30.0): orders work on an exchange that a module brings. Before, every one was refused.
+
 ## [0.24.1] - 2026-12-27
 
 ### Fixed
