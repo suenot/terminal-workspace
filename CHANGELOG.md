@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.26.0] - 2026-12-28
+
+### Added
+- Pins profitmaker v4.12.0 (contract 1.31.0): an account can name its sub-account, so orders and transfers work on CEX.IO. The accounts service cannot store the name yet, so the terminal refuses it there.
+
+### Fixed
+- Orders, cancels and own trades of a margin account no longer go to the spot account of a ccxt exchange. They are refused.
+
 ## [0.25.1] - 2026-12-27
 
 ### Fixed
