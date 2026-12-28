@@ -4,6 +4,12 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.27.0] - 2026-12-28
+
+### Added
+- Pins profitmaker v4.13.0 (contract 1.32.0): an account that the accounts service keeps can name its sub-account too, so CEX.IO works with a MarketMaker sign-in. The accounts service stores the name since its version 1.16.0, the keychain since contract 3.
+- The edit form of an account shows that a sub-account is stored and can remove it.
+
 ## [0.26.0] - 2026-12-28
 
 ### Added
