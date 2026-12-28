@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.28.0] - 2026-12-29
+
+### Added
+- Pins profitmaker v4.14.0: a Binance, Bybit or OKX account with a key of sandbox.marketmaker.cc trades on the sandbox. The terminal now depends on the sandbox for such accounts.
+
 ## [0.27.0] - 2026-12-28
 
 ### Added
