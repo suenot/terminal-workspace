@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.28.1] - 2026-12-29
+
+### Fixed
+- Pins profitmaker v4.14.0 as 0.28.0 says. The 0.28.0 tag still points at the previous commit.
+
 ## [0.28.0] - 2026-12-29
 
 ### Added
