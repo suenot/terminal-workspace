@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.29.0] - 2026-12-29
+
+### Added
+- Pins profitmaker v4.15.0: an exchange account kept for the sandbox shows a Sandbox mark.
+
 ## [0.28.1] - 2026-12-29
 
 ### Fixed
