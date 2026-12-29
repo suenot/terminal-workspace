@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.31.0] - 2026-12-29
+
+### Added
+- Pins profitmaker v4.17.5: the terminal works on a phone and loads faster.
+
+### Fixed
+- An order over WebSocket goes over REST when its socket closes before the message is written.
+
 ## [0.30.0] - 2026-12-29
 
 ### Added
