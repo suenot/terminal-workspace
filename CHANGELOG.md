@@ -4,6 +4,11 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.30.0] - 2026-12-29
+
+### Added
+- Pins profitmaker v4.16.0 (contract 1.34.0): cross margin orders on Binance, Bitget and KuCoin, and orders and cancellations over WebSocket on the exchanges that were checked.
+
 ## [0.29.0] - 2026-12-29
 
 ### Added
