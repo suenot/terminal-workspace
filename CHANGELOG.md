@@ -4,6 +4,17 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.32.0] - 2026-12-30
+
+### Added
+- Pins profitmaker v4.18.0 (contract 1.34.0): cross margin orders on Bybit, OKX and Gate, margin mode and loan in Place Order. Thanks to KasenDing.
+
+### Changed
+- ccxt 4.6.0.
+
+### Fixed
+- The Rust server applies the margin rules of the Bun server (v4.17.6).
+
 ## [0.31.0] - 2026-12-29
 
 ### Added
