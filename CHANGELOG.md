@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.33.0] - 2026-12-31
+
+### Added
+- Pins profitmaker v4.19.1 (contract 1.35.0): isolated margin on Binance, Bitget and KuCoin (balances, transfers and orders). Thanks to KasenDing.
+
+### Fixed
+- An account on an exchange whose credentials the terminal cannot store is refused with a clear message, not saved. Thanks to KasenDing.
+
 ## [0.32.0] - 2026-12-30
 
 ### Added
