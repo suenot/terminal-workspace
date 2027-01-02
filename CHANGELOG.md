@@ -4,6 +4,14 @@ Changes of the Profitmaker workspace as a whole, newest first (Keep a Changelog,
 
 ## [Unreleased]
 
+## [0.34.0] - 2027-01-02
+
+### Added
+- Pins profitmaker v4.20.0 (contract 1.35.0): a link such as `/?pair=ETH/BTC&exchanges=binance,kucoin` opens the pair on the chosen exchanges, and the tab menu copies such a link. Thanks to KasenDing.
+
+### Fixed
+- The Rust server refuses an account whose credentials the terminal cannot store, like the Bun server (v4.19.2). Thanks to KasenDing.
+
 ## [0.33.0] - 2026-12-31
 
 ### Added
